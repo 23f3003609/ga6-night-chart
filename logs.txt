@@ -558,3 +558,5 @@
 2026-12-17 20:13:44 D11: readings differ [('consensus', '11752'), ('llm', '11752'), ('tesseract', '12')] -> 11752
 2026-12-17 20:13:44 D12: readings differ [('consensus', '43318'), ('llm', '43318'), ('tesseract', '5516')] -> 43318
 2026-12-17 20:13:44 direct extraction: readout+images=12, data=0, tooltip=0, script=0, text=0 -> readout+images
+2026-12-17 20:13:46 graded: 12/12 exact, best mark 1
+2026-12-17 20:13:46 EVENT [success] graded: Submitted 12 dates: 12/12 exact, best mark 1
